@@ -8,7 +8,7 @@ tags:
 - Data science machine learning
 ---
 
-At many companies, there are few data scientists and many projects which may be very interesting for the business to
+At mohamed companies, there are few data scientists and many projects which may be very interesting for the business to
 apply machine learning on. For most of these companies, starting greenfield projects with a data scientist on the team
 might be either a difficult political battle (to get assigned resources) or impossible, if there are no data scientists yet.
 
